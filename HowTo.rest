@@ -53,9 +53,8 @@ Most commonly used info will be in :
 
 GPS;ATT;NTUN;CTUN;MODE;BAT;BARO;RCOU;RCIN when asked
 
-.. note:: MP is a bit out of date here with its suggested values (CURR no longer exists)
 
-.. note:: also that the NTUN and CTUN sub-messages vary by vehicle and that the MODE numbers also vary by vehicle when you try to display them (I have included a mode gauge, but its only for Plane)
+_** Note that the NTUN and CTUN sub-messages vary by vehicle and that the MODE numbers also vary by vehicle when you try to display them**_
 
 Example
 =======
@@ -68,7 +67,7 @@ The biggest hurdle for me, was understanding the relationship of data to DATA PR
 The standard DASHWARE tutorials and helps files will let you understand the finer points and project creation , itself.
 
 Hints and Tips
-===========
+==============
  
 - Anytime you edit the DATA PROFILE or DATA TYPEs you are using in the project, you will need to delete the existing data file entry and reload it
 
@@ -76,5 +75,11 @@ Hints and Tips
 
 - If you create a gauge, it only exists in your project folder, to add it to the library, you will need to import it into the library or copy into the GAUGES folder of the DASHWARE folder in documents.
 
+Distance from Home
+==================
+
+Since ArduPilot does not provide this as a logged value, once you have created the .CSV file, you will need to add a column next to the GPS Lat/Lon column labeled "Home_Dist" and at the first row with a value, add something like this:
 
 =IF (I18 = "", "",ACOS( SIN($H$18*PI()/180)*SIN(H18*PI()/180) + COS($H$18*PI()/180)*COS(H18*PI()/180)*COS(I18*PI()/180-$I$18*PI()/180) ) * 6371000)
+
+where the home lat long is in H18/I18 (or whatever row has the home gps value after lock) and then fill the column downward with this formula in order to compute each GPS entry into a distance (in meters) from home.
