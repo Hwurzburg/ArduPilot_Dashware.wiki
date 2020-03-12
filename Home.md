@@ -1,1 +1,13 @@
 Welcome to the ArduPilot_Dashware wiki!
+
+This is a work in progress:
+
+- [] Initial setup based off OverloadUT/apm-dashware
+- [] Update APM profile and guage set to basic ArduPilot Plane- metric
+- [] Add imperial to Plane
+- [] Add RCIN and SERVO out gauges
+- [] Add QuadPlane gauges
+- [] Update APM Copter profile adn guage set to basic ARduPilot Copter - metric
+- [] Add imperial option for Copter
+
+I hope that new gauges/profiles will be added by third parties over time
