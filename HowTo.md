@@ -17,8 +17,9 @@ With considerable effort and trial and error, I eventually learned how to work w
 Pretty simple really. It takes a video file and takes a data log file and overlays guages using that data on the video file to create a composite video. It can do some low level video editing and titling also.
 The complexity comes in its sophisticated hierarchical data import and structuring. As well as its ultra sophisticated gauge creation capabilities.
 
-To get data in, it has to be in a CSV file with columns of data, and time-stamped rows. Usually the first row is the column headers by which data is initially referenced. Subsequent rows are data values logged each time stamp. Notice that Ardupilot logs different data packets at different periods. Partial GPS and BAT packets are shown below in the file:
+To get data in, it has to be in a CSV file with columns of data, and time-stamped rows. Usually the first row is the column headers by which data is initially referenced. Subsequent rows are data values logged each time stamp. Notice that Ardupilot logs different data packets at different periods. Partial GPS and BAT packets are shown below in the file: 
 
+![](https://github.com/Hwurzburg/ArduPilot_Dashware/blob/master/Untitled.jpg)
 
 This data is read in using a DATA PROFILE, which can manipulate column data, creating new columns, and then, assign a column to a DATA TYPE for use in the gauges.
 
