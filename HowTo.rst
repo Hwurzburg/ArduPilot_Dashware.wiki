@@ -46,7 +46,7 @@ You can also create your own DATA TYPES, especially for Ardupilot specific stuff
 So, to review, you need a DATA PROFILE to interpolate and convert your CSV log file data, and set the time data type. And also to map that manipulated data to standard or custom gauge DATA TYPEs. You can then place gauges from the library or create your own.
 
 Mission Planner DASHWARE CSV file
-=============================
+=================================
 Mission Planner can create a CSV file from a dataflash log of the flight. Under the Control-F expert menu, there is a DASHWARE button, It will ask for a .bin file to convert, and what log messages to include.
 
 Most commonly used info will be in :
@@ -54,13 +54,15 @@ Most commonly used info will be in :
 GPS;ATT;NTUN;CTUN;MODE;BAT;BARO;RCOU;RCIN when asked
 
 
-_** Note that the NTUN and CTUN sub-messages vary by vehicle and that the MODE numbers also vary by vehicle when you try to display them**_
+** Note that the NTUN and CTUN sub-messages vary by vehicle and that the MODE numbers also vary by vehicle when you try to display them**
 
 Example
 =======
-In order to help, I have attached a link to an example project. Here is the resulting video of a MiniTalon Quadplane flight with telemetry overlays:
+Here is the resulting video of a MiniTalon Quadplane flight with telemetry overlays:
 
-If you unzip the folder and start DASHWARE, then open the project in the unzipped folder, an example ArduPilot.xml DATA PROFILE is provided, as well as a few guages to explore how they are formated.
+https://youtu.be/CRyn336Qmj8
+
+See the FILES section of this wiki for a guide to the files and where to put them in your DASHWARE documents folder on your computer.
 
 The biggest hurdle for me, was understanding the relationship of data to DATA PROFILE, to DATA TYPE to Gauge field inputs.
 
@@ -73,7 +75,7 @@ Hints and Tips
 
 - If you edit the above, you will also need to re-synchronize the video and data
 
-- If you create a gauge, it only exists in your project folder, to add it to the library, you will need to import it into the library or copy into the GAUGES folder of the DASHWARE folder in documents.
+- If you create a gauge, it only exists in your project folder, to add it to the library, you will need to import it into the library or copy into the GAUGES folder of the DASHWARE folder in your documents folder.
 
 Distance from Home
 ==================

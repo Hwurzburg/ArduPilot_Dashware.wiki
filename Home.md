@@ -2,8 +2,8 @@ Welcome to the ArduPilot_Dashware wiki!
 
 This is a work in progress:
 
-- [] Initial setup based off OverloadUT/apm-dashware
-- [] Update APM profile and guage set to basic ArduPilot Plane- metric
+- [X] Initial setup based off OverloadUT/apm-dashware
+- [X] Update APM profile and guage set to basic ArduPilot Plane- metric
 - [] Add imperial to Plane
 - [] Add RCIN and SERVO out gauges
 - [] Add QuadPlane gauges
