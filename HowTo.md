@@ -1,6 +1,6 @@
-Welcome to the ArduPilot_Dashware wiki!
+# Welcome to the ArduPilot_Dashware wiki!
 
-Using DASHWARE with Ardupilot
+## Using DASHWARE with Ardupilot
 
 For the purposes of this, I will assume that the reader is casually aware of what DASHWARE is and does.
 
@@ -12,8 +12,7 @@ Unfortunately, the templates available by searching the web are out of date or i
 
 With considerable effort and trial and error, I eventually learned how to work with DASHWARE, and create custom ArduPilot data profiles and gauges
 
-How Dashware Works
-==================
+## How Dashware Works
 
 Pretty simple really. It takes a video file and takes a data log file and overlays guages using that data on the video file to create a composite video. It can do so low level video editing and titling also.
 The complexity comes in its sophisticated hierarchical data import and structuring. As well as its ultra sophisticated gauge creation capabilities.
@@ -23,8 +22,8 @@ To get data in, it has to be in a CSV file with columns of data, and time-stampe
 
 This data is read in using a DATA PROFILE, which can manipulate column data, creating new columns, and then, assign a column to a DATA TYPE for use in the gauges.
 
-DATA PROFILES
-=============
+## DATA PROFILES
+
 While you can use the raw data for a gauge, usually you will want to interpolate it or fill null values with the last non-value, since the rows do not usually have data for every column. If you don’t manipulate it, the gauges will stutter or glitch to zero all the time because for EVERY time stamp, ALL gauges are updated, whether or not the column has data in it.
 
 (In addition, a DATA PROFILE must have the timestamp column converted to seconds and assigned to the only “required column mapping” to a DATA TYPE, “Data Running Time”.)
@@ -45,8 +44,8 @@ You can also create your own DATA TYPES, especially for Ardupilot specific stuff
 
 So, to review, you need a DATA PROFILE to interpolate and convert your CSV log file data, and set the time data type. And also to map that manipulated data to standard or custom gauge DATA TYPEs. You can then place gauges from the library or create your own.
 
-Mission Planner DASHWARE CSV file
-=================================
+## Mission Planner DASHWARE CSV file
+
 Mission Planner can create a CSV file from a dataflash log of the flight. Under the Control-F expert menu, there is a DASHWARE button, It will ask for a .bin file to convert, and what log messages to include.
 
 Most commonly used info will be in :
@@ -54,22 +53,21 @@ Most commonly used info will be in :
 GPS;ATT;NTUN;CTUN;MODE;BAT;BARO;RCOU;RCIN when asked
 
 
-** Note that the NTUN and CTUN sub-messages vary by vehicle and that the MODE numbers also vary by vehicle when you try to display them**
+_**Note that the NTUN and CTUN sub-messages vary by vehicle and that the MODE numbers also vary by vehicle when you try to display them**_
 
-Example
-=======
+## Example
+
 Here is the resulting video of a MiniTalon Quadplane flight with telemetry overlays:
 
 https://youtu.be/CRyn336Qmj8
 
-See the FILES section of this wiki for a guide to the files and where to put them in your DASHWARE documents folder on your computer.
+See the **FILES** section of this wiki for a guide to the files and where to put them in your DASHWARE documents folder on your computer.
 
 The biggest hurdle for me, was understanding the relationship of data to DATA PROFILE, to DATA TYPE to Gauge field inputs.
 
 The standard DASHWARE tutorials and helps files will let you understand the finer points and project creation , itself.
 
-Hints and Tips
-==============
+## Hints and Tips
  
 - Anytime you edit the DATA PROFILE or DATA TYPEs you are using in the project, you will need to delete the existing data file entry and reload it
 
@@ -77,11 +75,10 @@ Hints and Tips
 
 - If you create a gauge, it only exists in your project folder, to add it to the library, you will need to import it into the library or copy into the GAUGES folder of the DASHWARE folder in your documents folder.
 
-Distance from Home
-==================
+## Distance from Home
 
 Since ArduPilot does not provide this as a logged value, once you have created the .CSV file, you will need to add a column next to the GPS Lat/Lon column labeled "Home_Dist" and at the first row with a value, add something like this:
 
-=IF (I18 = "", "",ACOS( SIN($H$18*PI()/180)*SIN(H18*PI()/180) + COS($H$18*PI()/180)*COS(H18*PI()/180)*COS(I18*PI()/180-$I$18*PI()/180) ) * 6371000)
+`=IF (I18 = "", "",ACOS( SIN($H8*PI()/180)*SIN(H18*PI()/180) + COS($H8*PI()/180)*COS(H18*PI()/180)*COS(I18*PI()/180-$I8*PI()/180) ) * 6371000)`
 
-where the home lat long is in H18/I18 (or whatever row has the home gps value after lock) and then fill the column downward with this formula in order to compute each GPS entry into a distance (in meters) from home.
+where the home lat long is in H18/I18 (or change to whatever row has the home gps value after lock) and then fill the column downward with this formula in order to compute each GPS entry into a distance (in meters) from home.
