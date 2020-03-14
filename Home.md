@@ -4,7 +4,7 @@ This is a work in progress:
 
 - [X] Initial setup based off OverloadUT/apm-dashware
 - [X] Update APM profile and guage set to basic ArduPilot Plane- metric
-- [] Add imperial to Plane
+- [X] Add imperial to Plane
 - [] Add RCIN and SERVO out gauges
 - [] Add QuadPlane gauges
 - [] Update APM Copter profile adn guage set to basic ARduPilot Copter - metric
