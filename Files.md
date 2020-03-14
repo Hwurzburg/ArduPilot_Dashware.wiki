@@ -2,13 +2,12 @@
 
 
 ## Folders
-- DataProfiles - contains data templates to interpret the log CSV file....copy to DASHWARE DataProfile documents folder on your computer (not your project folder).
-    - ArduPlane.xml - basic setup for Plane
-    - ArduCopter.xml - basic setup for Copter
+- DataProfiles - contains data templates to interpret the log CSV file....copy to DashWare's DataProfile documents folder on your computer (not your project folder).
+    - ArduPilot.xml - basic setup for Plane/Copter/Rover
 
-- Gauges - gauges created to use the above profiles...some are vehicle specific..name is pretty self-explanatory. Copy to DASHWARE GAUGES folder, they will appear in the toolbox for project use.
+- Gauges - gauges created to use the above profiles...some are vehicle specific..name is pretty self-explanatory. Copy to DashWare Gauges folder, they will appear in the toolbox for project use.
 
 - Settings - where custom Data Types are stored...copy the CustomDataTypes.xml
-       to DASHWARE's folder of same name
+       to DashWare's Settings folder
 
-- Examples: An example project....Copy the folder to the Dashware Projects directory, copy the Settings and DataProfile folders' contents over to the Dashware directory. The .csv file is the datafile for a flight, with a shortened version of a flight's video available at: https://youtu.be/9KL4A4693nM. Download it from YouTube for experimenting.Open Dashware and the project folder you added....have fun!
+- Examples: An example project....Copy the folder to the Dashware Projects directory, copy the Settings and DataProfiles folders' contents over to the Dashware directory's folder. The .csv file is the datafile for a flight, with a shortened version of a flight's video available at: https://youtu.be/9KL4A4693nM. Download the video from YouTube for experimenting. Open DashWare and the project folder you added...it will ask for the video and data file...use the ArduPilot data profile when asked...have fun!
