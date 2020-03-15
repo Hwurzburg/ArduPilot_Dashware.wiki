@@ -60,7 +60,7 @@ _**Note that the NTUN and CTUN sub-messages vary by vehicle and that the MODE nu
 
 Here is the resulting video of a MiniTalon Quadplane flight with telemetry overlays:
 
-https://youtu.be/CRyn336Qmj8
+https://youtu.be/mdaCKloMmdU
 
 See the **FILES** section of this wiki for a guide to the files and where to put them in your DASHWARE documents folder on your computer.
 
@@ -78,8 +78,9 @@ The standard DASHWARE tutorials and helps files will let you understand the fine
 
 ## Distance from Home
 
-Since ArduPilot does not provide this as a logged value, once you have created the .CSV file, you will need to add a column next to the GPS Lat/Lon column labeled "Home_Dist" and at the first row with a value, add something like this:
+Since ArduPilot does not provide this as a logged value, once you have created the .CSV file, you will need to add a column next to the GPS Lat/Lon column labeled "Home_Dist" and at the first row with a value, add something like this for the Home_Dist calculation for row 18, with GPS Lat and Lon in columns H and I,for example:
 
-`=IF (I18 = "", "",ACOS( SIN($H8*PI()/180)*SIN(H18*PI()/180) + COS($H8*PI()/180)*COS(H18*PI()/180)*COS(I18*PI()/180-$I8*PI()/180) ) * 6371000)`
+`=IF (I18 = "", "",ACOS( SIN($H$8*PI()/180)*SIN(H18*PI()/180) + COS($H$8*PI()/180)*COS(H18*PI()/180)*COS(I18*PI()/180-$I$8*PI()/180) ) * 6371000)`
 
-where the home lat long is in H18/I18 (or change to whatever row has the home gps value after lock) and then fill the column downward with this formula in order to compute each GPS entry into a distance (in meters) from home.
+where the home lat long is in H8/I8 (or change to whatever row has the home gps value after lock) and then fill the column downward with this formula in order to compute each GPS entry into a distance (in meters) from home.
+Note: you wont see this formula in the example file, since its already been converted back to CSV.
