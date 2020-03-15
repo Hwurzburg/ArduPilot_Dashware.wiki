@@ -1,4 +1,4 @@
-# Welcome to the ArduPilot_Dashware wiki!
+# Welcome to the ArduPilot_DashWare wiki!
 
 ## Using DASHWARE with Ardupilot
 
@@ -78,7 +78,7 @@ The standard DASHWARE tutorials and helps files will let you understand the fine
 
 ## Distance from Home
 
-Since ArduPilot does not provide this as a logged value, once you have created the .CSV file, you will need to add a column next to the GPS Lat/Lon column labeled "Home_Dist" and at the first row with a value, add something like this for the Home_Dist calculation for row 18, with GPS Lat and Lon in columns H and I,for example:
+Since ArduPilot does not provide this as a logged value, once you have created the .CSV file, you will need to add a column next to the GPS Lat/Lon column labeled "Home_Dist" and at the first row with a value, add something like this for the Home_Dist calculation for row 18, with GPS Lat and Lon in columns H and I,and home value in row 8,for example:
 
 `=IF (I18 = "", "",ACOS( SIN($H$8*PI()/180)*SIN(H18*PI()/180) + COS($H$8*PI()/180)*COS(H18*PI()/180)*COS(I18*PI()/180-$I$8*PI()/180) ) * 6371000)`
 
