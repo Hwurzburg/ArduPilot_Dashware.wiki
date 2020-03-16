@@ -7,7 +7,7 @@ This is a work in progress:
 - [X] Add imperial to Plane
 - [X] Add RCIN and SERVO out gauges
 - [] Add QuadPlane gauges
-- [] Update APM Copter profile adn guage set to basic ARduPilot Copter - metric
-- [] Add imperial option for Copter
+- [X] Update APM Copter profile adn guage set to basic ARduPilot Copter - metric
+- [X] Add imperial option for Copter
 
 I hope that new gauges/profiles will be added by third parties over time
