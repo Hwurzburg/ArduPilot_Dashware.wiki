@@ -5,7 +5,7 @@
 - DataProfiles - contains data templates to interpret the log CSV file....copy to DashWare's DataProfile documents folder on your computer (not your project folder).
     - ArduPilot.xml - basic setup for Plane/Copter/Rover
 
-- Gauges - gauges created to use the above profiles...some are vehicle specific..name is pretty self-explanatory. Copy to DashWare Gauges folder, they will appear in the toolbox for project use.
+- Gauges - gauges created to use the above profiles...some are vehicle specific..name is pretty self-explanatory. Copy to DashWare Gauges folder, they will appear in the toolbox for project use. Both metric and imperial versions are provided, as well as Plane and Copter flight mode panels.
 
 - Settings - where custom Data Types are stored...copy the CustomDataTypes.xml
        to DashWare's Settings folder
