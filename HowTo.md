@@ -51,7 +51,7 @@ Mission Planner can create a CSV file from a dataflash log of the flight. Under 
 
 Most commonly used info will be in :
 
-GPS;ATT;NTUN;CTUN;MODE;BAT;BARO;RCOU;RCIN when asked
+GPS;ATT;NTUN;CTUN;MODE;BAT;BARO;RCOU;RCIN;NKF2 when asked
 
 
 _**Note that the NTUN and CTUN sub-messages vary by vehicle and that the MODE numbers also vary by vehicle when you try to display them**_
