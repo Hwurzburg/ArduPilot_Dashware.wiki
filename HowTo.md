@@ -49,6 +49,8 @@ So, to review, you need a DATA PROFILE to interpolate and convert your CSV log f
 
 Mission Planner can create a CSV file from a dataflash log of the flight. Under the Control-F expert menu, there is a DASHWARE button, It will ask for a .bin file to convert, and what log messages to include.
 
+_**Note that you need to use a version of Mission Planner created after 3/17/2020. Prior versions had a formatting error**_.
+
 Most commonly used info will be in :
 
 GPS;ATT;NTUN;CTUN;MODE;BAT;BARO;RCOU;RCIN;NKF2 when asked
